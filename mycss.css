@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(242, 242, 238);
+    padding: 10px;
+}
+
+.order-card {
+    width: 250px;
+}
+
+.img-container {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: visible;
+    margin-bottom: 25px;
+}
+
+/* .img-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+} */
+
+.order-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.add-to-cart-btn {
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: white;
+    border: 1px solid #b68d88 ;
+    padding: 10px 20px;
+    border-radius:  25px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.order-info {
+    margin-top: 35px;
+    padding-left: 5px;
+}
+
+.category {
+    color: #99524a;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    margin-top: 0;
+}
+
+.order-description {
+    color: #371709; 
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.price {
+    color: #ac340f;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: 4px;
+}
+
+/* for the grids */
+.grid-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.order-card {
+    float: left;
+    width: 31%;
+    margin-right: 2%;
+    margin-bottom: 40px;
+    box-sizing: border-box;
+}
+
+.order-card:nth-child(3n) {
+    margin-right: 0;
+}
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.main-title {
+    font-family: 'Public Sans', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #3a271e;
+    margin-bottom: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.desserts-column {
+    float: left;
+    width: 68%;
+}
+
+.cart-column {
+    float: right;
+    width: 30%;
+}
+
+.cart-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    min-height: 300px;
+    text-align: center;
+}
+
+.cart-card h3 {
+    color: #c73b0f;
+    text-align: left;
+    margin-top: 0;
+}
+.cart-card p {
+    color: #8b361dce;
+    text-align: left;
+    /* margin-top: 90; */
+}
+.cart-card i {
+    color: #aaa3a1;
+    text-align: left;
+    font-size:50px;
+    /* margin-top: 0; */
+}
+
+@media (max-width: 900px) {
+  .desserts-column, .cart-column {
+    width: 100%;    /* Make them full width */
+    float: none;    /* Stop floating so they stack vertically */
+  }
+}
